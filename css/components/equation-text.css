@@ -1,0 +1,16 @@
+@import "/css/base/colors.css";
+@import "/css/base/font.css";
+
+/* --- Equation --- */
+equation {
+    display: block;
+
+    padding-top: 10px;
+    padding-bottom: 10px;
+    padding-left: 50px;
+
+    font-weight: var(--menu-weight-std);
+    font-size: var(--menu-size-std);
+
+    color: var(--blue-gray);
+}

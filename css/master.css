@@ -8,6 +8,7 @@
 @import "/css/base/nav.css";
 
 /* --- Components --- */
+@import "/css/components/equation-text.css";
 @import "/css/components/progressor-buttons.css";
 @import "/css/components/site-header.css";
 @import "/css/components/wiki-link.css";

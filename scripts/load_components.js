@@ -17,14 +17,42 @@ class HtmlComponent extends HTMLElement {
             );
         }
 
-        this.innerHTML = await response.text();
+        // Save any HTML that may have been in the custom tag.
+        const customInner = this.innerHTML;
+
+        // Create a DOM parser to look for a 'children' element.
+        const parser = new DOMParser();
+        const componentDoc = parser.parseFromString(await response.text(), "text/html");
+        const childrenElement = componentDoc.querySelector("children");
+
+        // If a 'children' element exists, replace it with a parsed version of the HTML that was given in the original tag.
+        if (childrenElement) {
+            const childDoc = parser.parseFromString(customInner, "text/html");
+            childrenElement.replaceWith(...Array.from(childDoc.body.childNodes));
+        }
+
+        // Insert the results.
+        this.innerHTML = componentDoc.body.innerHTML;
     }
 }
 
+/**
+ * Represents an equation as defined in /components. 
+ */
+class EquationText extends HtmlComponent {
+    connectedCallback() {
+        this.loadComponent("/components/equation-text.html");
+    }
+}
+customElements.define("equation-text", EquationText)
+
+/**
+ * Represents the top-level site header defined in /components.
+ * The SiteHeader is used for navigating between the various modules of the site. 
+ */
 class SiteHeader extends HtmlComponent {
     connectedCallback() {
         this.loadComponent("/components/site-header.html");
     }
 }
-
 customElements.define("site-header", SiteHeader);
