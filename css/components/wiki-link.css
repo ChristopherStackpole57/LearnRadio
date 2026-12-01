@@ -1,7 +1,7 @@
-@import "../base/colors.css";
+@import "/css/base/colors.css";
 
 /* --- Wiki Link --- */
-.wiki-link, .wiki-link:visited {
+wiki-link a, wiki-link a:visited {
     font-weight: bold;
     font-style: italic;
 
@@ -10,7 +10,7 @@
     color: var(--blue-gray)
 }
 
-.wiki-link:hover {
+wiki-link a:hover {
     border: 3px solid black;
     border-radius: 10px;
 

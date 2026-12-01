@@ -17,12 +17,35 @@ class HtmlComponent extends HTMLElement {
             );
         }
 
+        // Extract parameters passed to element.
+        let parameters = {};
+        for (const attribute of this.attributes) {
+            parameters[attribute.name.toUpperCase()] = attribute.value;
+        }
+
         // Save any HTML that may have been in the custom tag.
         const customInner = this.innerHTML;
 
+        // Load component template and substitute parameters.
+        let template = await response.text();
+        template = template.replace(
+            // Regex:
+            // The parameter template is ${PARAM_NAME}
+            // \$       Match the '$' literal
+            // \{       Match the '{' literal
+            // (\w+)    Capture the parameter name
+            // \}       Match the '}' literal
+            // g        Match globally (every occurence)
+            /\$\{(\w+)\}/g,
+            (match, parameter) => {
+                console.log(match, parameter);
+                return parameters[parameter] ?? match;
+            }
+        );
+
         // Create a DOM parser to look for a 'children' element.
         const parser = new DOMParser();
-        const componentDoc = parser.parseFromString(await response.text(), "text/html");
+        const componentDoc = parser.parseFromString(template, "text/html");
         const childrenElement = componentDoc.querySelector("children");
 
         // If a 'children' element exists, replace it with a parsed version of the HTML that was given in the original tag.
@@ -56,3 +79,15 @@ class SiteHeader extends HtmlComponent {
     }
 }
 customElements.define("site-header", SiteHeader);
+
+/**
+ * Represents a link to an external wikipedia article, defined in /components.
+ * The WikiLinks are a convienently way for pointing users to a wiki page about
+ * specific topics.
+ */
+class WikiLink extends HtmlComponent {
+    connectedCallback() {
+        this.loadComponent("/components/wiki-link.html");
+    }
+}
+customElements.define("wiki-link", WikiLink);
