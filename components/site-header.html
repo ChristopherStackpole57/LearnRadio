@@ -1,3 +1,10 @@
+<!-- NOTE:
+    In this HTML file, all content references are made via absolute path reference, e.g.:
+        "/index.html"
+        "/images/icons/drop_down.png"
+    This is done so that content references will be valid regardless of where the header code
+    is placed during dynamic site generation.
+-->
 <header>
     <section-header>
         <a href="/index.html">
@@ -15,6 +22,19 @@
             <a href="/radio-basics/03-applications.html">03. Applications</a>
             <a href="/radio-basics/04-amateur-radio.html">04. Amateur Radio</a>
             <a href="/radio-basics/05-sdr-fpga.html">05. SDR and FPGA</a>
+        </section-header-dropdown>
+    </section-header>
+    <section-header>
+        <a href="/radio-quizzes/01.html">
+            <p>Radio Quizzes</p>
+            <img class="drop-down-icon" src="/images/icons/drop_down.png">
+        </a>
+        <section-header-dropdown>
+            <a href="/radio-quizzes/quiz-01.html">Quiz 01</a>
+            <a href="/radio-quizzes/quiz-02.html">Quiz 02</a>
+            <a href="/radio-quizzes/quiz-03.html">Quiz 03</a>
+            <a href="/radio-quizzes/quiz-04.html">Quiz 04</a>
+            <a href="/radio-quizzes/quiz-05.html">Quiz 05</a>
         </section-header-dropdown>
     </section-header>
     <section-header>
