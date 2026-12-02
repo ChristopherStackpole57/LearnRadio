@@ -28,6 +28,60 @@
                 </a>
             </div>
             <hr/>
+            <h3>Quiz: Radio Waves</h3>
+            <form action="/server/check_answers" method="POST">
+                <quiz-question id="q1" title="Question 1"
+                    text="What distinguishes electromagnetic waves, including radio waves, from mechanical waves such as sound?">
+                    <answer-radio qnum="q1" onum="o1" label="They carry no energy during propagation."></answer-radio>
+                    <answer-radio qnum="q1" onum="o2" label="They cannot be reflected by physical objects."></answer-radio>
+                    <answer-radio qnum="q1" onum="o3" label="They always travel faster than sound in every medium."></answer-radio>
+                    <answer-radio qnum="q1" onum="o4" label="They can propagate through a vacuum."></answer-radio>
+                </quiz-question>
+                <quiz-question id="q2" title="Question 2" 
+                    text="A radio transmitter operates at 100 MHz. Assuming propagation through a vaccum, approximately what is the wavelength of its carrier wave?">
+                    <answer-radio qnum="q2" onum="o1" label="3 centimeters."></answer-radio>
+                    <answer-radio qnum="q2" onum="o2" label="30 centimeters."></answer-radio>
+                    <answer-radio qnum="q2" onum="o3" label="3 meters."></answer-radio>
+                    <answer-radio qnum="q2" onum="o4" label="30 meters."></answer-radio>
+                    <answer-radio qnum="q2" onum="o5" label="3 meters."></answer-radio>
+                </quiz-question>
+                <quiz-question id="q3" title="Question 3"
+                    text="For electromagnetic waves propagating through a vacuum, increasing frequency results in a shorter wavelength.">
+                    <answer-tf qnum="q3"></answer-tf>
+                </quiz-question>
+                <quiz-question id="q4" title="Question 4"
+                    text="Which of the following are physical phneomena that electromagnetic waves, including radio waves, can exhibit? Select all that apply.">
+                    <answer-sata qnum="q4" onum="o1" label="Mechanical compression."></answer-sata>
+                    <answer-sata qnum="q4" onum="o2" label="Diffraction."></answer-sata>
+                    <answer-sata qnum="q4" onum="o3" label="Reflection."></answer-sata>
+                    <answer-sata qnum="q4" onum="o4" label="Refraction."></answer-sata>
+                </quiz-question>
+                <quiz-question id="q5" title="Question 5"
+                    text="What is the defining characteristic of Line-of-Sight (LOS) radio propagation?">
+                    <answer-radio qnum="q5" onum="o1" label="The signal must travel through a wired connection."></answer-radio>
+                    <answer-radio qnum="q5" onum="o2" label="The transmitter and receiver have a sufficiently unobstructed direct propagation path."></answer-radio>
+                    <answer-radio qnum="q5" onum="o3" label="The signal travels along the Earth's surface."></answer-radio>
+                    <answer-radio qnum="q5" onum="o4" label="The signal is reflected by the ionosphere."></answer-radio>
+                </quiz-question>
+                <quiz-question id="q6" title="Question 6"
+                    text="Ground-wave propagation occurs when radio waves are refracted by the Earth's ionosphere and return toward the surface.">
+                    <answer-tf qnum="q6"></answer-tf>
+                </quiz-question>
+                <quiz-question id="q7" title="Question 7"
+                    text="Which modulation technique transmits information by varying the amplitude of a carrier wave?">
+                    <answer-radio qnum="q7" onum="o1" label="Quadrature Amplitude Modulation (QAM)."></answer-radio>
+                    <answer-radio qnum="q7" onum="o2" label="Amplitude Modulation (AM)."></answer-radio>
+                    <answer-radio qnum="q7" onum="o3" label="Phase Shift Keying (PSK)."></answer-radio>
+                    <answer-radio qnum="q7" onum="o4" label="Frequency Modulation (FM)."></answer-radio>
+                </quiz-question>
+                <quiz-question id="q8" title="Question 8"
+                    text="What happens when an antenna receives an incoming radio wave?">
+                    <answer-radio qnum="q8" onum="o1" label="The antenna converts the radio wave into an acoustic wave."></answer-radio>
+                    <answer-radio qnum="q8" onum="o2" label="The antenna amplifies the incoming signal using its own power supply."></answer-radio>
+                    <answer-radio qnum="q8" onum="o3" label="The antenna converts the wave directly into digital information."></answer-radio>
+                    <answer-radio qnum="q8" onum="o4" label="The incoming electromagnetic field induces an electrical signal in the antenna."></answer-radio>
+                </quiz-question>
+            </form>
         </main>
         <footer>
 
