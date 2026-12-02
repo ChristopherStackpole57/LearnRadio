@@ -96,6 +96,13 @@ customElements.define("wiki-link", WikiLink);
 
 //////////////////////////////////////////////////
 
+class Quiz_AnswerFitb extends HtmlComponent {
+    connectedCallback() {
+        this.loadComponent("/components/quiz/answer-fitb.html");
+    }
+}
+customElements.define("answer-fitb", Quiz_AnswerFitb);
+
 class Quiz_AnswerRadio extends HtmlComponent {
     connectedCallback() {
         this.loadComponent("/components/quiz/answer-radio.html");
