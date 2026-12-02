@@ -59,6 +59,8 @@ class HtmlComponent extends HTMLElement {
     }
 }
 
+//////////////////////////////////////////////////
+
 /**
  * Represents an equation as defined in /components. 
  */
@@ -91,3 +93,33 @@ class WikiLink extends HtmlComponent {
     }
 }
 customElements.define("wiki-link", WikiLink);
+
+//////////////////////////////////////////////////
+
+class Quiz_AnswerRadio extends HtmlComponent {
+    connectedCallback() {
+        this.loadComponent("/components/quiz/answer-radio.html");
+    }
+}
+customElements.define("answer-radio", Quiz_AnswerRadio);
+
+class Quiz_AnswerSata extends HtmlComponent {
+    connectedCallback() {
+        this.loadComponent("/components/quiz/answer-sata.html");
+    }
+}
+customElements.define("answer-sata", Quiz_AnswerSata);
+
+class Quiz_AnswerTf extends HtmlComponent {
+    connectedCallback() {
+        this.loadComponent("/components/quiz/answer-tf.html");
+    }
+}
+customElements.define("answer-tf", Quiz_AnswerTf);
+
+class Quiz_QuizQuestion extends HtmlComponent {
+    connectedCallback() {
+        this.loadComponent("/components/quiz/quiz-question.html");
+    }
+}
+customElements.define("quiz-question", Quiz_QuizQuestion);
