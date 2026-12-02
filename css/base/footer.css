@@ -2,7 +2,7 @@
 
 /* --- Footer --- */
 footer {
-    height: 5%;
+    min-height: 5vh;
 
     background-color: var(--navy-blue);
 

@@ -38,6 +38,10 @@
     padding-right: 5%;
 }
 
+.progressor-buttons a:hover {
+    background-color: var(--light-gray);
+}
+
 /* --- Back Arrow Button --- */
 .back-arrow-button {
     max-width: 5%;
