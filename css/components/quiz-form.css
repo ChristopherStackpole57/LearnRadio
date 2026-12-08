@@ -1,0 +1,40 @@
+@import "/css/base/colors.css";
+@import "/css/base/font.css";
+
+/* --- Submit Button --- */
+quiz-form button {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+
+    border: 0.1vw black solid;
+    border-radius: 0.5vw;
+
+    padding: 0.5% 2%;
+
+    font-weight: var(--progressor-buttons-weight-std);
+    font-size: var(--progressor-buttons-size-std);
+
+    background-color: transparent;
+
+    color: var(--blue-gray);
+    
+    cursor: pointer;
+
+    transition: border-color 0.2s ease, background-color 0.2s ease, color 0.2s ease;
+}
+
+quiz-form button:hover {
+    background-color: var(--light-gray)
+}
+
+quiz-form button:active {
+    background-color: var(--blue-gray);
+    color: white;
+}
+
+quiz-form button:focus-visible {
+    outline: 0.15vw solid var(--light-gray);
+    outline-offset: 0.2vw;
+}

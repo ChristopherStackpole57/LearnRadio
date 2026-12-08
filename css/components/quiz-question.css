@@ -1,0 +1,68 @@
+@import "/css/base/colors.css";
+@import "/css/base/colors.css";
+
+/* --- Quiz Question --- */
+quiz-question {
+    display: block;
+
+    margin: 5vh 0;
+
+    width: 100%;
+}
+
+/* --- Fieldsets --- */
+quiz-question fieldset {
+    border: 2px solid var(--blue-gray);
+    border-radius: 12px;
+    padding: 0vh 1vw 2vh;
+    transition: border-color 0.2s ease, background-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+quiz-question legend {
+    padding: 0 0.75vw;
+
+    font-weight: var(--menu-weight-std);
+    font-size: var(--menu-size-std);
+
+    color: var(--blue-gray);
+}
+
+quiz-question p {
+    margin: 1vh 0 2vh;
+
+    color: var(--blue-gray);
+}
+
+/* --- Correctness States --- */
+quiz-question fieldset.unanswered {
+    border-color: var(--blue-gray);
+    background-color: var(--white);
+}
+
+quiz-question fieldset.correct {
+    border-color: var(--green);
+    background-color: var(--light-green);
+    box-shadow: 0 0 0 3px rgb(34 197 94 / 10%);
+}
+
+quiz-question fieldset.wrong {
+    border-color: var(--red);
+    background-color: var(--light-red);
+    box-shadow: 0 0 0 3px rgb(239 68 68 / 10%);
+}
+
+quiz-question fieldset.correct,
+quiz-question fieldset.wrong {
+    animation: grade-in 0.25s ease-out;
+}
+
+@keyframes grade-in {
+    from {
+        transform: translateY(3px);
+        opacity: 0.8;
+    }
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
