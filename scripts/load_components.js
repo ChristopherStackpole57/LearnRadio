@@ -130,6 +130,13 @@ class Quiz_QuizForm extends HtmlComponent {
 }
 customElements.define("quiz-form", Quiz_QuizForm);
 
+class Quiz_QuizQuestionInline extends HtmlComponent {
+    connectedCallback() {
+        this.ready = this.loadComponent("/components/quiz/quiz-question-inline.html");
+    }
+}
+customElements.define("quiz-question-inline", Quiz_QuizQuestionInline);
+
 class Quiz_QuizQuestion extends HtmlComponent {
     connectedCallback() {
         this.ready = this.loadComponent("/components/quiz/quiz-question.html");
