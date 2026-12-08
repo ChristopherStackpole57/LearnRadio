@@ -54,23 +54,25 @@
                 digital signal processing algorithms.
                 <br/><br/>
                 For example, an SDR might be configured to:
-                <ul>
-                    <li>
-                        Receive and demodulate an FM broadcast.
-                    </li>
-                    <li>
-                        Decode digital radio transmissions.
-                    </li>
-                    <li>
-                        Analyze signals across a range of frequencies.
-                    </li>
-                    <li>
-                        Record radio frequency samples for later analysis.
-                    </li>
-                    <li>
-                        Generate and transmit digitally modulated signals, if the hardware supports transmission.
-                    </li>
-                </ul>
+            </p>
+            <ul>
+                <li>
+                    Receive and demodulate an FM broadcast.
+                </li>
+                <li>
+                    Decode digital radio transmissions.
+                </li>
+                <li>
+                    Analyze signals across a range of frequencies.
+                </li>
+                <li>
+                    Record radio frequency samples for later analysis.
+                </li>
+                <li>
+                    Generate and transmit digitally modulated signals, if the hardware supports transmission.
+                </li>
+            </ul>
+            <p>
                 The important distinction is that an SDR is still a physical radio. It requires antennas, electronic components, and circuitry
                 to interact with electromagnetic waves. The software operates on digital representations of those signals after they have been
                 converted into data.
@@ -89,24 +91,26 @@
                     Antenna → RF Front End → ADC → Digital Signal Processing → Recovered Information
                 </equation-text>
                 Each stage performs a different function:
-                <ul>
-                    <li>
-                        <b>Antenna:</b> Captures electromagnetic energy and converts it into an electrical signal.
-                    </li>
-                    <li>
-                        <b>RF Front End:</b> Conditions the incoming signal using components such as filters, amplifiers, and mixers. It may select or
-                        translate the desired frequency range.
-                    </li>
-                    <li>
-                        <b>Analog-to-Digital Converter (ADC):</b> Converts the analog electrical signal into a sequence of digital samples.
-                    </li>
-                    <li>
-                        <b>Digital Signal Processing (DSP):</b> Processes the samples to filter, demodulate, decode, or otherwise analyze the signal.
-                    </li>
-                    <li>
-                        <b>Application:</b> Presents the recovered information to the user or passes it to another system.
-                    </li>
-                </ul>
+            </p>
+            <ul>
+                <li>
+                    <b>Antenna:</b> Captures electromagnetic energy and converts it into an electrical signal.
+                </li>
+                <li>
+                    <b>RF Front End:</b> Conditions the incoming signal using components such as filters, amplifiers, and mixers. It may select or
+                    translate the desired frequency range.
+                </li>
+                <li>
+                    <b>Analog-to-Digital Converter (ADC):</b> Converts the analog electrical signal into a sequence of digital samples.
+                </li>
+                <li>
+                    <b>Digital Signal Processing (DSP):</b> Processes the samples to filter, demodulate, decode, or otherwise analyze the signal.
+                </li>
+                <li>
+                    <b>Application:</b> Presents the recovered information to the user or passes it to another system.
+                </li>
+            </ul>
+            <p>
                 The ADC is an especially important component because it marks the transition between the analog and digital portions of the receiver.
                 Once the signal has been converted into digital samples, software and programmable hardware can manipulate it mathematically.
             
@@ -115,23 +119,25 @@
                     Information → Digital Signal Processing → DAC → RF Front End → Antenna
                 </equation-text>
                 The stages are similar, but different:
-                <ul>
-                    <li>
-                        <b>Application:</b> Provides the information to be transmitted, such as audio or digital data.
-                    </li>
-                    <li>
-                        <b>Digital Signal Processing:</b> Encodes and modulates the information into digital samples representing the desired waveform.
-                    </li>
-                    <li>
-                        <b>Digital-to-Audio Converter (DAC):</b> Converts the digital samples into an analog electrical signal.
-                    </li>
-                    <li>
-                        <b>RF Front End:</b> Filters, amplifies, and translates the signal to the desired radio frequency.
-                    </li>
-                    <li>
-                        <b>Antenna:</b> Converts the electrical signal into electromagnetic energy that propagates through space.
-                    </li>
-                </ul>
+            </p>
+            <ul>
+                <li>
+                    <b>Application:</b> Provides the information to be transmitted, such as audio or digital data.
+                </li>
+                <li>
+                    <b>Digital Signal Processing:</b> Encodes and modulates the information into digital samples representing the desired waveform.
+                </li>
+                <li>
+                    <b>Digital-to-Audio Converter (DAC):</b> Converts the digital samples into an analog electrical signal.
+                </li>
+                <li>
+                    <b>RF Front End:</b> Filters, amplifies, and translates the signal to the desired radio frequency.
+                </li>
+                <li>
+                    <b>Antenna:</b> Converts the electrical signal into electromagnetic energy that propagates through space.
+                </li>
+            </ul>
+            <p>
                 Not all SDR devices support transmission. Some inexpensive devices, such as common RTL-SDR receivers, are designed for rcepetion
                 only. Transmitting requires hardware with a suitable transmit chain, as well as compliance with applicable radio regulations.
             </p>
@@ -161,27 +167,29 @@
                 of the operations needed to recover information from received signals or prepare information for transmission.
                 <br/><br/>
                 Some common DSP operations include:
-                <ul>
-                    <li>
-                        <b>Filtering:</b> Removes unwanted frequency components while preserving the desired signal.
-                    </li>
-                    <li>
-                        <b>Frequency Translation:</b> Shifts a signal from one frequency range to another.
-                    </li>
-                    <li>
-                        <b>Demodulation:</b> Extracts information from a modulated carrier.
-                    </li>
-                    <li>
-                        <b>Decoding:</b> Converts encoded digital data back into its original representation.
-                    </li>
-                    <li>
-                        <b>Fast Fourier Transform (FFT):</b> Converts a signal from the time domain into the frequency domain, making it
-                        easier to examine its spectral content.
-                    </li>
-                    <li>
-                        <b>Detection:</b> Identifies the presence of signals or particular signal characteristics.
-                    </li>
-                </ul>
+            </p>
+            <ul>
+                <li>
+                    <b>Filtering:</b> Removes unwanted frequency components while preserving the desired signal.
+                </li>
+                <li>
+                    <b>Frequency Translation:</b> Shifts a signal from one frequency range to another.
+                </li>
+                <li>
+                    <b>Demodulation:</b> Extracts information from a modulated carrier.
+                </li>
+                <li>
+                    <b>Decoding:</b> Converts encoded digital data back into its original representation.
+                </li>
+                <li>
+                    <b>Fast Fourier Transform (FFT):</b> Converts a signal from the time domain into the frequency domain, making it
+                    easier to examine its spectral content.
+                </li>
+                <li>
+                    <b>Detection:</b> Identifies the presence of signals or particular signal characteristics.
+                </li>
+            </ul>
+            <p>
                 These operations can be combined into a processing chain to implement a complete radio receiver or transmitter. For example, a digital FM
                 receiver might use a filter to isolate an FM broadcast channel, demodulate the frequency variations, and recover the original audio. Because
                 these operations are implemented digitally, they can be modified, reordered, or replaced without necessarily changing the physical radio
@@ -197,17 +205,19 @@
                 An FPGA contains configurable logic blocks, programmable interconnections, and other resources such as memory blocks and dedicated arithmetic
                 units. Engineers configure these resources to implement a particular digital circuit. FPGAs are commonly programmed using Hardware Description
                 Languages (HDLs), such as:
-                <ul>
-                    <li>
-                        <b>VHDL:</b> A language used to describe digital hardware and its behavior.
-                    </li>
-                    <li>
-                        <b>Verilog:</b> Another widely used language for describing digital logic.
-                    </li>
-                    <li>
-                        <b>SystemVerilog:</b> An extension of Verilog that adds features for  hardware design and verification.
-                    </li>
-                </ul>
+            </p>
+            <ul>
+                <li>
+                    <b>VHDL:</b> A language used to describe digital hardware and its behavior.
+                </li>
+                <li>
+                    <b>Verilog:</b> Another widely used language for describing digital logic.
+                </li>
+                <li>
+                    <b>SystemVerilog:</b> An extension of Verilog that adds features for  hardware design and verification.
+                </li>
+            </ul>
+            <p>
                 These languages describe hardware structures and behaviors, rather than ordinary software instructions. For example, an engineer could design
                 an FPGA circuit that performs digital filtering. Once configured, the FPGA can process incoming samples continuously as they arrive. This makes
                 FPGAs particularly useful for applications that require high throughput, predictable timing, and low latency.
@@ -219,26 +229,28 @@
                 more efficiently by implementing them directly in hardware.
                 <br/><br/>
                 Common FPGA applications in SDR include:
-                <ul>
-                    <li>
-                        <b>Digital Filtering:</b> Removes unwanted signal components.
-                    </li>
-                    <li>
-                        <b>Digital Down Conversion (DDC):</b> Shifts a selected signal toward baseband and reduces its sampling rate.
-                    </li>
-                    <li>
-                        <b>Digital Up Conversion (DUC):</b> Moves a baseband signal toward a higher digital intermediate frequency for transmission.
-                    </li>
-                    <li>
-                        <b>Channelization:</b> Separates a wideband signal into multiple narrower frequency channels.
-                    </li>
-                    <li>
-                        <b>FFT Processing:</b> Performs frequency-domain analysis.
-                    </li>
-                    <li>
-                        <b>Modulation and Demodulation:</b> Implements the mathematical operations required by communication systems.
-                    </li>
-                </ul>
+            </p>
+            <ul>
+                <li>
+                    <b>Digital Filtering:</b> Removes unwanted signal components.
+                </li>
+                <li>
+                    <b>Digital Down Conversion (DDC):</b> Shifts a selected signal toward baseband and reduces its sampling rate.
+                </li>
+                <li>
+                    <b>Digital Up Conversion (DUC):</b> Moves a baseband signal toward a higher digital intermediate frequency for transmission.
+                </li>
+                <li>
+                    <b>Channelization:</b> Separates a wideband signal into multiple narrower frequency channels.
+                </li>
+                <li>
+                    <b>FFT Processing:</b> Performs frequency-domain analysis.
+                </li>
+                <li>
+                    <b>Modulation and Demodulation:</b> Implements the mathematical operations required by communication systems.
+                </li>
+            </ul>
+            <p>
                 One major advantage of an FPGA is parallelism. Multiple processing stages can operate at the same time, allowing FPGAs to process a continuous stream of
                 samples without waiting for a general-purpose processor to execute each operation in sequence. FPGAs are not necessarily better than CPUs or GPUs for
                 every task. They require specialized development, and theur logic resources are limited. However, they are particularly useful when a system needs to process
@@ -264,21 +276,23 @@
             <h3>SDR and Software Development Tools</h3>
             <p>
                 One of the most imporant advantages of SDR is the ability to develop and modify radio systems using software. Several tools are commonly used for SDR development:
-                <ul>
-                    <li>
-                        <b>GNU Radio:</b> A free and open-source software development toolkit for building SDR applications. It provides a library of signal-processing blocks
-                        that can be connected into processing chains called flowgraphs.
-                    </li>
-                    <li>
-                        <b>Python:</b> A high-level language commonly used for signal analysis, prototyping, automation, and working with digital signal processing libraries. 
-                    </li>
-                    <li>
-                        <b>C and C++:</b> Low-level languages that are useful for developing high performance signal processing applications, device drivers, and custom SDR software.
-                    </li>
-                    <li>
-                        <b>MATLAB and Simulink:</b> Languages that provide tools for modeling, simulating, and testing signal processing algorithms and communication systems.
-                    </li>
-                </ul>
+            </p>
+            <ul>
+                <li>
+                    <b>GNU Radio:</b> A free and open-source software development toolkit for building SDR applications. It provides a library of signal-processing blocks
+                    that can be connected into processing chains called flowgraphs.
+                </li>
+                <li>
+                    <b>Python:</b> A high-level language commonly used for signal analysis, prototyping, automation, and working with digital signal processing libraries. 
+                </li>
+                <li>
+                    <b>C and C++:</b> Low-level languages that are useful for developing high performance signal processing applications, device drivers, and custom SDR software.
+                </li>
+                <li>
+                    <b>MATLAB and Simulink:</b> Languages that provide tools for modeling, simulating, and testing signal processing algorithms and communication systems.
+                </li>
+            </ul>
+            <p>
                 Some SDR platforms also provide development tools for programming their onboard FPGAs. This allows developers to move computationally intensive
                 processing from a host computer onto the radio hardware itself.
             </p>
@@ -288,22 +302,24 @@
                 multiple channels.
                 <br/><br/>
                 Some common examples include:
-                <ul>
-                    <li>
-                        <b>RTL-SDR:</b> An inexpensive, USB-based receiver commonly used for learning about radio signals and experimenting with SDR. Most RTL-SDR
-                        devices are receive-only.
-                    </li>
-                    <li>
-                        <b>HackRF One:</b> A half-duplex SDR transceiver that supports both reception and transmission over a broad frequency range.
-                    </li>
-                    <li>
-                        <b>ADALM-PLUTO:</b> A programmable SDR transceiver designed for education, experimentation, and wireless communications development.
-                    </li>
-                    <li>
-                        <b>Universal Software Radio Peripheral (USRP):</b> A family of SDR platforms designed for research, development, and professional RF
-                        applications. Different models offer different capabilities, bandwidths, and processing architectures.
-                    </li>
-                </ul>
+            </p>
+            <ul>
+                <li>
+                    <b>RTL-SDR:</b> An inexpensive, USB-based receiver commonly used for learning about radio signals and experimenting with SDR. Most RTL-SDR
+                    devices are receive-only.
+                </li>
+                <li>
+                    <b>HackRF One:</b> A half-duplex SDR transceiver that supports both reception and transmission over a broad frequency range.
+                </li>
+                <li>
+                    <b>ADALM-PLUTO:</b> A programmable SDR transceiver designed for education, experimentation, and wireless communications development.
+                </li>
+                <li>
+                    <b>Universal Software Radio Peripheral (USRP):</b> A family of SDR platforms designed for research, development, and professional RF
+                    applications. Different models offer different capabilities, bandwidths, and processing architectures.
+                </li>
+            </ul>
+            <p>
                 The appropriate hardware depends on the application. A basic receiver is sufficient for learning about signal reception and analysis, while
                 more advanced projects may require transmit capability, wider bandwidths, multiple channels, or onboard FPGA processing.
             </p>

@@ -30,6 +30,11 @@ main p {
     font-size: var(--main-p-size-std);
 }
 
+main li {
+    font-weight: var(--main-p-weight-std);
+    font-size: var(--main-p-size-std);
+}
+
 main.main-flipped-colors {
     background-color: var(--blue-gray);
 
