@@ -1,0 +1,11 @@
+@import "/css/base/colors.css";
+@import "/css/base/font.css";
+
+.hero {
+    display: flex;
+    justify-content: space-between;
+
+    margin: 10vh 10vw 0;
+
+    width: 80%;
+}

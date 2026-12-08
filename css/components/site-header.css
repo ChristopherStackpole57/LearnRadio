@@ -21,6 +21,8 @@ section-header {
 
     padding-left: 1%;
     padding-right: 1%;
+
+    transition: background-color 0.2s ease;
 }
 
 section-header a {
@@ -87,9 +89,12 @@ section-header-dropdown {
 
     width: 100%;
 
+    opacity: 0;
     background-color: var(--navy-blue);
     
     color: var(--white);
+
+    transition: opacity 0.2s ease;
 }
 
 section-header-dropdown a {
@@ -97,13 +102,22 @@ section-header-dropdown a {
     padding-left: 5%;
 
     width: 95%;
+
+    transition: background-color 0.2s ease, color 0.2s ease;
 }
 
 section-header:hover section-header-dropdown {
     display: block;
+
+    opacity: 1;
 }
 
 section-header-dropdown a:hover {
     background-color: var(--light-gray);
+    color: var(--blue-gray);
+}
+
+section-header-dropdown a:active {
+    background-color: var(--white);
     color: var(--blue-gray);
 }

@@ -28,6 +28,8 @@
     text-decoration: none;
 
     color: var(--blue-gray);
+
+    transition: background-color 0.2s ease, color 0.2s ease;
 }
 
 .progressor-buttons a p {
@@ -40,6 +42,11 @@
 
 .progressor-buttons a:hover {
     background-color: var(--light-gray);
+}
+
+.progressor-buttons a:active {
+    background-color: var(--blue-gray);
+    color: var(--white);
 }
 
 /* --- Back Arrow Button --- */

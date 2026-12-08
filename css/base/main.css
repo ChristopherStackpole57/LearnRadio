@@ -2,7 +2,8 @@
 @import "font.css";
 
 /* --- Main --- */
-main {
+main,
+main.main-flipped-colors {
     flex-grow: 1;
 
     margin: 0px;
@@ -29,7 +30,7 @@ main p {
     font-size: var(--main-p-size-std);
 }
 
-.main-flipped-colors {
+main.main-flipped-colors {
     background-color: var(--blue-gray);
 
     color: var(--white);

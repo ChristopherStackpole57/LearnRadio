@@ -1,0 +1,8 @@
+@import "/css/base/colors.css";
+@import "/css/base/font.css";
+
+/* --- Page Viewer --- */
+#page-viewer {
+    width: 600px;
+    height: 400px;
+}

@@ -1,0 +1,32 @@
+@import "/css/base/colors.css";
+@import "/css/base/font.css";
+
+/* --- Start Learning --- */
+#start-learning {
+    border-radius: 0.35vw;
+    
+    padding: 1vh;
+
+    font-weight: var(--progressor-button-weight-std);
+    font-size: var(--progressor-button-size-std);
+
+    text-decoration: none;
+
+    background-color: var(--green);
+    color: var(--white);
+
+    transition: background-color 0.2s ease;
+}
+
+#start-learning:hover {
+    background-color: var(--dark-green);
+}
+
+#start-learning:active {
+    background-color: var(--light-gray);
+}
+
+#start-learning:focus-active {
+    outline: 0.15vw solid var(--light-gray);
+    outline-offset: 0.2vw;
+}

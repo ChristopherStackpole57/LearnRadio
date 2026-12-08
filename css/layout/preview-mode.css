@@ -1,0 +1,12 @@
+body.preview-mode site-header,
+body.preview-mode nav,
+body.preview-mode .progressor-buttons,
+body.preview-mode hr,
+body.preview-mode footer {
+    display: none;
+}
+
+body.preview-mode main {
+    margin: 0;
+    padding: 2.5%;
+}
