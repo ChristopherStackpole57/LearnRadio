@@ -29,7 +29,8 @@
             </div>
             <hr/>
             <h3>Quiz: Radio Waves</h3>
-            <form action="/server/check_answers" method="POST">
+            <form action="/server/check_answers.php" method="POST">
+                <input type="hidden" name="quiz_source" value="quiz02">
                 <quiz-question id="q1" title="Question 1"
                     text="What distinguishes electromagnetic waves, including radio waves, from mechanical waves such as sound?">
                     <answer-radio qnum="q1" onum="o1" label="They carry no energy during propagation."></answer-radio>
@@ -81,6 +82,7 @@
                     <answer-radio qnum="q8" onum="o3" label="The antenna converts the wave directly into digital information."></answer-radio>
                     <answer-radio qnum="q8" onum="o4" label="The incoming electromagnetic field induces an electrical signal in the antenna."></answer-radio>
                 </quiz-question>
+                <button type="submit">Submit</button>
             </form>
         </main>
         <footer>

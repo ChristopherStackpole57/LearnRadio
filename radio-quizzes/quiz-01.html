@@ -30,6 +30,7 @@
             <hr/>
             <h3>Quiz: 01. Introduction</h3>
             <form action="/server/check_answers.php" method="POST">
+                <input type="hidden" name="quiz_source" value="quiz01"/>
                 <quiz-question id="q1" title="Question 1" 
                     text="What is radio communication fundamentally based on?">
                     <answer-radio qnum="q1" onum="o1" label="Mechanical vibrations traveling through the air."></answer-radio>
@@ -45,7 +46,7 @@
                     <answer-radio qnum="q2" onum="o4" label="Radio transmissions do not require any electrical equipment."></answer-radio>
                 </quiz-question>
                 <quiz-question id="q3" title="Question 3"
-                    text="Which of the following is an example of a civilian application of radio technology?">
+                    text="Which of the following is an example of a civilian application of radio technology? Select all that apply.">
                     <answer-sata qnum="q3" onum="o1" label="Aircraft navigation and communication."></answer-sata>
                     <answer-sata qnum="q3" onum="o2" label="Commerical radio broadcasting."></answer-sata>
                     <answer-sata qnum="q3" onum="o3" label="Wireless networking."></answer-sata>
@@ -81,6 +82,7 @@
                     text="The process of protecting information by transforming it so that unauthorized parties cannot easily understand it is called">
                     <answer-fitb qnum="q10"></answer-fitb>
                 </quiz-question>
+                <button type="submit">Submit</button>
             </form>
         </main>
         <footer>

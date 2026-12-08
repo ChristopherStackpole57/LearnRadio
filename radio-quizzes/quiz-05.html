@@ -23,15 +23,100 @@
                     <p>Back</p>
                 </a>
                 <a href="quiz-01.html">
-                    <p>Restart</p>
+                    <p>Back to Start</p>
                     <img class="back-arrow-button" src="/images/icons/right_arrow.png">
                 </a>
             </div>
             <hr/>
+            <quiz-form>
+                <quiz-question id="q1" title="Question 1"
+                    text="What is the defining characteristic of a Software Defined Radio (SDR)?">
+                    <answer-radio qnum="q1" onum="o1" label="It does not require physical radio hardware."></answer-radio>
+                    <answer-radio qnum="q1" onum="o2" label="It performs many radio signal processing functions through software and digital processing."></answer-radio>
+                    <answer-radio qnum="q1" onum="o3" label="It can only receive digital transmissions."></answer-radio>
+                    <answer-radio qnum="q1" onum="o4" label="It uses an FPGA for every signal processing operation."></answer-radio>
+                </quiz-question>
+                <quiz-question id="q2" title="Question 2"
+                    text="What is the primary function of an Analog-to-Digital Converter (ADC) in an SDR receiver?">
+                    <answer-radio qnum="q2" onum="o1" label="To amplify the incoming radio signal."></answer-radio>
+                    <answer-radio qnum="q2" onum="o2" label="To convert digital samples into radio waves."></answer-radio>
+                    <answer-radio qnum="q2" onum="o3" label="To convert an analog electrical signal into digital samples."></answer-radio>
+                    <answer-radio qnum="q2" onum="o4" label="To remove all noise from a received signal."></answer-radio>
+                </quiz-question>
+                <quiz-question id="q3" title="Question 3"
+                    text="Which component performs the reverse operation of an ADC?">
+                    <answer-radio qnum="q3" onum="o1" label="FPGA."></answer-radio>
+                    <answer-radio qnum="q3" onum="o2" label="DAC."></answer-radio>
+                    <answer-radio qnum="q3" onum="o3" label="CPU."></answer-radio>
+                    <answer-radio qnum="q3" onum="o4" label="RF Filter."></answer-radio>
+                </quiz-question>
+                <quiz-question id="q4" title="Question 4"
+                    text="What is the purpose of digital signal processing (DSP) in an SDR?">
+                    <answer-radio qnum="q4" onum="o1" label="To manipulate digital samples to extract or transmit information."></answer-radio>
+                    <answer-radio qnum="q4" onum="o2" label="To physically construct an antenna."></answer-radio>
+                    <answer-radio qnum="q4" onum="o3" label="To generate electrical power for the radio."></answer-radio>
+                    <answer-radio qnum="q4" onum="o4" label="To eliminate the need for an RF front end."></answer-radio>
+                </quiz-question>
+                <quiz-question id="q5" title="Question 5"
+                    text="What does an FPGA provide that makes it useful for SDR applications?">
+                    <answer-radio qnum="q5" onum="o1" label="Unlimited memory capacity."></answer-radio>
+                    <answer-radio qnum="q5" onum="o2" label="The ability to implement programmable digital circuits that operate in parallel."></answer-radio>
+                    <answer-radio qnum="q5" onum="o3" label="The ability to receive radio waves without an antenna."></answer-radio>
+                    <answer-radio qnum="q5" onum="o4" label="A replacement for all analog radio components."></answer-radio>
+                </quiz-question>
+                <quiz-question id="q6" title="Question 6"
+                    text="Which of the following is a common application of an FPGA in an SDR?">
+                    <answer-radio qnum="q6" onum="o1" label="Digital filtering and frequency conversions."></answer-radio>
+                    <answer-radio qnum="q6" onum="o2" label="Physically rotating an antenna."></answer-radio>
+                    <answer-radio qnum="q6" onum="o3" label="Generating acoustic sound waves."></answer-radio>
+                    <answer-radio qnum="q6" onum="o4" label="Replacing the radio frequency antenna connector."></answer-radio>
+                </quiz-question>
+                <quiz-question id="q7" title="Question 7"
+                    text="An SDR is entirely software-based and does not require specialized electronic hardware.">
+                    <answer-tf qnum="q7"></answer-tf>
+                </quiz-question>
+                <quiz-question id="q8" title="Question 8"
+                    text="Increasing the sampling rate allows a digital system to represent a wider range of signal frequencies, assuming the rest of the system supports it?">
+                    <answer-tf qnum="q8"></answer-tf>
+                </quiz-question>
+                <quiz-question id="q9" title="Question 9"
+                    text="An FPGA generally executes instructions in the same way as a conventional CPU.">
+                    <answer-tf qnum="q9"></answer-tf>
+                </quiz-question>
+                <quiz-question id="q10" title="Question 10"
+                    text="Every SDR device supports both transmitting and receiving radio signals.">
+                    <answer-tf qnum="q10"></answer-tf>
+                </quiz-question>
+                <quiz-question id="q11" title="Question 11"
+                    text="Which of the following are common digital signal processing operations in an SDR? Select all that apply.">
+                    <answer-sata qnum="q11" onum="o1" label="Filtering."></answer-sata>
+                    <answer-sata qnum="q11" onum="o2" label="Demodulation."></answer-sata>
+                    <answer-sata qnum="q11" onum="o3" label="Frequency translation."></answer-sata>
+                    <answer-sata qnum="q11" onum="o4" label="Decoding."></answer-sata>
+                    <answer-sata qnum="q11" onum="o5" label="Mechanical antenna construction."></answer-sata>
+                </quiz-question>
+                <quiz-question id="q12" title="Question 12"
+                    text="Which of the following are advantages of using an FPGA in an SDR? Select all that apply.">
+                    <answer-sata qnum="q12" onum="o1" label="Parallel processing capabilities."></answer-sata>
+                    <answer-sata qnum="q12" onum="o2" label="Predictable processing latency."></answer-sata>
+                    <answer-sata qnum="q12" onum="o3" label="Ability to implement custom digital circuits."></answer-sata>
+                    <answer-sata qnum="q12" onum="o4" label="Unlimited computational resources."></answer-sata>
+                    <answer-sata qnum="q12" onum="o5" label="Real-time processing of continuous data streams."></answer-sata>
+                </quiz-question>
+                <quiz-question id="q13" title="Question 13"
+                    text="The process of converting a continuous analog signal into a sequence of digital measurements is called">
+                    <answer-fitb qnum="q13"></answer-fitb>
+                </quiz-question>
+                <quiz-question id="q14" title="Question 14"
+                    text="The two components commonly used to represent a complex radio signal are commonly abbreviated to ">
+                    <answer-fitb qnum="q14"></answer-fitb>
+                </quiz-question>
+            </quiz-form>
         </main>
         <footer>
 
         </footer>
-        <script src="/scripts/load_components.js"></script>
+        <script defer src="/scripts/load_components.js"></script>
+        <script defer src="/scripts/submit_form.js"></script>
     </body>
 </html>
