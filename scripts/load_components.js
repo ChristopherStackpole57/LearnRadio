@@ -38,7 +38,6 @@ class HtmlComponent extends HTMLElement {
             // g        Match globally (every occurence)
             /\$\{(\w+)\}/g,
             (match, parameter) => {
-                console.log(match, parameter);
                 return parameters[parameter] ?? match;
             }
         );
@@ -123,6 +122,13 @@ class Quiz_AnswerTf extends HtmlComponent {
     }
 }
 customElements.define("answer-tf", Quiz_AnswerTf);
+
+class Quiz_QuizForm extends HtmlComponent {
+    connectedCallback() {
+        this.loadComponent("/components/quiz/quiz-form.html");
+    }
+}
+customElements.define("quiz-form", Quiz_QuizForm);
 
 class Quiz_QuizQuestion extends HtmlComponent {
     connectedCallback() {
