@@ -1,9 +1,16 @@
 let quiz = null;
 let form = null;
 
-async function markResponses()
-{
-
+function markResponses(results) {
+    for (const [qnum, isCorrect] of Object.entries(results)) {
+        const questionFieldset = form.querySelector(`#${qnum} fieldset`);
+        
+        if (isCorrect) {
+            questionFieldset.className = "correct";
+        } else {
+            questionFieldset.className = "wrong";
+        }
+    }
 }
 
 async function handleSubmit(event) {
@@ -11,16 +18,26 @@ async function handleSubmit(event) {
 
     const formData = new FormData(form);
 
-    console.log("sending: ");
-    console.log(JSON.stringify(Object.fromEntries(formData)));
+    const questions = document.querySelectorAll("quiz-question");
+    questions.forEach(question => {
+        const qnum = question.id;
+
+        const selected = question.querySelectorAll('input[type="checkbox"]:checked');
+        const values = Array.from(selected)
+            .map(input => input.value)
+            .join(",");
+
+        if (values.length > 0) formData.set(qnum, values);
+    });
 
     const response = await fetch(form.action, {
         method: form.method,
         body: formData
     });
-    
+
     const results = await response.json();
-    console.log(results);
+
+    markResponses(results);
 } 
 
 async function awaitQuizInit() {

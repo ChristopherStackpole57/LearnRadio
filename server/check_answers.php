@@ -20,11 +20,7 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
     foreach ($correctAnswers as $index => $correctAnswer) {
         $question = "q" . ($index + 1);
         $submittedAnswer = $_POST[$question] ?? null;
-        $results[$question] = [
-            "submitted" => $submittedAnswer,
-            "correct" => $correctAnswer,
-            "isCorrect" => $submittedAnswer === $correctAnswer
-        ];
+        $results[$question] = strtolower($submittedAnswer) === strtolower($correctAnswer);
     }
 
     header("Content-Type: application/json");
