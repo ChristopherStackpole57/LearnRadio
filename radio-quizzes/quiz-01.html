@@ -29,8 +29,7 @@
             </div>
             <hr/>
             <h3>Quiz: 01. Introduction</h3>
-            <form action="/server/check_answers.php" method="POST">
-                <input type="hidden" name="quiz_source" value="quiz01"/>
+            <quiz-form quiz_source="quiz01">
                 <quiz-question id="q1" title="Question 1" 
                     text="What is radio communication fundamentally based on?">
                     <answer-radio qnum="q1" onum="o1" label="Mechanical vibrations traveling through the air."></answer-radio>
@@ -82,12 +81,12 @@
                     text="The process of protecting information by transforming it so that unauthorized parties cannot easily understand it is called">
                     <answer-fitb qnum="q10"></answer-fitb>
                 </quiz-question>
-                <button type="submit">Submit</button>
-            </form>
+            </quiz-form>
         </main>
         <footer>
 
         </footer>
-        <script src="/scripts/load_components.js"></script>
+        <script defer src="/scripts/load_components.js"></script>
+        <script defer src="/scripts/submit_form.js"></script>
     </body>
 </html>

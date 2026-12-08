@@ -65,7 +65,7 @@ class HtmlComponent extends HTMLElement {
  */
 class EquationText extends HtmlComponent {
     connectedCallback() {
-        this.loadComponent("/components/equation-text.html");
+        this.ready = this.loadComponent("/components/equation-text.html");
     }
 }
 customElements.define("equation-text", EquationText)
@@ -76,7 +76,7 @@ customElements.define("equation-text", EquationText)
  */
 class SiteHeader extends HtmlComponent {
     connectedCallback() {
-        this.loadComponent("/components/site-header.html");
+        this.ready = this.loadComponent("/components/site-header.html");
     }
 }
 customElements.define("site-header", SiteHeader);
@@ -88,7 +88,7 @@ customElements.define("site-header", SiteHeader);
  */
 class WikiLink extends HtmlComponent {
     connectedCallback() {
-        this.loadComponent("/components/wiki-link.html");
+        this.ready = this.loadComponent("/components/wiki-link.html");
     }
 }
 customElements.define("wiki-link", WikiLink);
@@ -97,42 +97,42 @@ customElements.define("wiki-link", WikiLink);
 
 class Quiz_AnswerFitb extends HtmlComponent {
     connectedCallback() {
-        this.loadComponent("/components/quiz/answer-fitb.html");
+        this.ready = this.loadComponent("/components/quiz/answer-fitb.html");
     }
 }
 customElements.define("answer-fitb", Quiz_AnswerFitb);
 
 class Quiz_AnswerRadio extends HtmlComponent {
     connectedCallback() {
-        this.loadComponent("/components/quiz/answer-radio.html");
+        this.ready = this.loadComponent("/components/quiz/answer-radio.html");
     }
 }
 customElements.define("answer-radio", Quiz_AnswerRadio);
 
 class Quiz_AnswerSata extends HtmlComponent {
     connectedCallback() {
-        this.loadComponent("/components/quiz/answer-sata.html");
+        this.ready = this.loadComponent("/components/quiz/answer-sata.html");
     }
 }
 customElements.define("answer-sata", Quiz_AnswerSata);
 
 class Quiz_AnswerTf extends HtmlComponent {
     connectedCallback() {
-        this.loadComponent("/components/quiz/answer-tf.html");
+        this.ready = this.loadComponent("/components/quiz/answer-tf.html");
     }
 }
 customElements.define("answer-tf", Quiz_AnswerTf);
 
 class Quiz_QuizForm extends HtmlComponent {
     connectedCallback() {
-        this.loadComponent("/components/quiz/quiz-form.html");
+        this.ready = this.loadComponent("/components/quiz/quiz-form.html");
     }
 }
 customElements.define("quiz-form", Quiz_QuizForm);
 
 class Quiz_QuizQuestion extends HtmlComponent {
     connectedCallback() {
-        this.loadComponent("/components/quiz/quiz-question.html");
+        this.ready = this.loadComponent("/components/quiz/quiz-question.html");
     }
 }
 customElements.define("quiz-question", Quiz_QuizQuestion);
