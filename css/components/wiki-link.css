@@ -7,14 +7,13 @@ wiki-link a, wiki-link a:visited {
 
     text-decoration: none;
     
-    color: var(--blue-gray)
+    color: var(--blue-gray);
+
+    transition: color 0.2s ease;
 }
 
 wiki-link a:hover {
-    border: 3px solid black;
-    border-radius: 10px;
+    text-decoration: underline;
 
-    padding: 0.25%;
-
-    font-style: normal;
+    color: var(--light-gray);
 }
