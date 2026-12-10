@@ -1,0 +1,86 @@
+@import "/css/base/colors.css";
+@import "/css/base/font.css";
+
+.carousel {
+    display: flex;
+    gap: 1.5vw;
+
+    position: relative;
+
+    overflow: hidden;
+
+    width: 45vw;
+    height: 45vh;
+
+    container-type: size;
+}
+
+.carousel button {
+    align-self: center; 
+
+    border: transparent;
+    background: transparent;
+}
+
+.carousel button img {
+    width: 1.5vw;
+    height: 7.5vh;
+}
+
+.carousel-track {
+    display: flex;
+    gap: 20px;
+
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scroll-behavior: smooth;
+
+    scrollbar-width: none;
+}
+
+.carousel-track::-webkit-scrollbar {
+    display: none;
+}
+
+carousel-slide {
+    flex: 0 0 80%;
+    scroll-snap-align: center;
+
+    overflow: hidden;
+    
+    width: 10vw;
+    height: 97%;
+
+    border: 5px solid black;
+    border-radius: 12px;
+
+    background: var(--white);
+}
+
+carousel-slide iframe {
+    display: block;
+
+    width: 100%;
+    height: 100%;
+
+    border: none;
+    pointer-events: none;
+}
+
+.slide-caption {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+
+    padding: 30px;
+}
+
+.slide-caption b {
+    font-weight: var(--menu-weight-std);
+    font-size: var(--menu-size-std);
+}
+
+.slide-caption span {
+    font-weight: var(--nav-weight-std);
+    font-size: var(--nav-size-std);
+}

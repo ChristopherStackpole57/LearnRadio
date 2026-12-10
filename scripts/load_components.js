@@ -70,6 +70,13 @@ class EquationText extends HtmlComponent {
 }
 customElements.define("equation-text", EquationText)
 
+class ImageHolder extends HtmlComponent {
+    connectedCallback() {
+        this.ready = this.loadComponent("/components/image-holder.html");
+    }
+}
+customElements.define("image-holder", ImageHolder);
+
 /**
  * Represents the top-level site header defined in /components.
  * The SiteHeader is used for navigating between the various modules of the site. 
@@ -92,6 +99,15 @@ class WikiLink extends HtmlComponent {
     }
 }
 customElements.define("wiki-link", WikiLink);
+
+//////////////////////////////////////////////////
+
+class Carousel_CarouselSlide extends HtmlComponent {
+    connectedCallback() {
+        this.ready = this.loadComponent("/components/carousel/carousel-slide.html");
+    }
+}
+customElements.define("carousel-slide", Carousel_CarouselSlide);
 
 //////////////////////////////////////////////////
 
