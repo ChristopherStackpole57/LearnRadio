@@ -1,5 +1,5 @@
-@import "/base/colors.css";
-@import "/base/font.css";
+@import "/css/base/colors.css";
+@import "/css/base/font.css";
 
 image-holder {
     margin: 0 30vw;

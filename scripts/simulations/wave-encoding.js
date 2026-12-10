@@ -1,19 +1,22 @@
 const simulationCanvas = document.querySelector("#simulation-canvas");
 const encodingOption = document.querySelector("#encoding-select");
 const userInput = document.querySelector("#user-input");
-const runSimulationButton = document.querySelector("#run-simulation-button");
 
-const SAMPLE_RATE = 1000;
+const SAMPLE_RATE = 2000;
 const CARRIER_FREQUENCY = 10;
 const BITS_PER_CHARACTER = 8;
-const SAMPLES_PER_BIT = 100;
+const SAMPLES_PER_BIT = SAMPLE_RATE / CARRIER_FREQUENCY;
 const CARRIER_AMPLITUDE = 1.0;
 
-const ASK_HIGH = 1.5;
-const ASK_LOW = 0.5;
+const askHighSlider = document.querySelector("#ask-high-height");
+const askLowSlider = document.querySelector("#ask-low-height");
+const fskHighSlider = document.querySelector("#fsk-high-height");
+const fskLowSlider = document.querySelector("#fsk-low-height");
 
-const FSK_HIGH = 5;
-const FSK_LOW = 15;
+let askHigh = askHighSlider.value;
+let askLow = askLowSlider.value;
+let fskHigh = fskHighSlider.value;
+let fskLow = fskLowSlider.value;
 
 function encodeData(encodingMethod, input) {
     const encoder = new TextEncoder();
@@ -34,14 +37,13 @@ function encodeData(encodingMethod, input) {
             let frequency = CARRIER_FREQUENCY;
 
             if (encodingMethod == "ask") {
-                console.log("encode ask");
                 amplitude = bit == 1
-                    ? ASK_HIGH
-                    : ASK_LOW;
+                    ? askHigh
+                    : askLow;
             } else if (encodingMethod == "fsk") {
                 frequency = bit == 1
-                    ? FSK_HIGH
-                    : FSK_LOW;
+                    ? fskHigh
+                    : fskLow;
             }
 
             samples[sampleIndex] = amplitude * Math.sin(phase);
@@ -58,32 +60,9 @@ function encodeData(encodingMethod, input) {
         bitstring,
         samples
     }
-
-    // carrier
-    // c(t) = A_c sin(2π f_c t + φ)
-    // A_c is the carrier amplitude
-    // f_c is the carrier frequency
-    // t is the time
-    // φ initial phase
-
-    // in ask sim
-    // s(t) = [A_c + k_a m(t)]sin(2π f_c t)
-    // A_c is the carrier amplitude
-    // m(t) is the message signal
-    // k_a is the amlitude modulation sensitivity
-    // f_c is the carrier frequency
-    
-    // in fm sim
-    // s(t) = A_c sin(2π f_c t + 2π k_f int_{0}_{t} m(τ) dτ)
-    // A_c is the carrier amplitude
-    // f_c is the center carrier frequency
-    // m(t) is the message signal
-    // k_f is the frequency sensitivity
 }
 
 function runSimulation() {
-    console.log("run sim");
-
     const encodingType = encodingOption.value;
     const input = userInput.value;
 
@@ -119,9 +98,6 @@ function runSimulation() {
     context.lineWidth = 2;
     context.stroke();
 }
-runSimulationButton.addEventListener("click", () => {
-    runSimulation();
-});
 
 function resizeCanvas() {
     simulationCanvas.width = simulationCanvas.clientWidth;
@@ -132,3 +108,11 @@ function resizeCanvas() {
 }
 window.addEventListener("resize", resizeCanvas);
 resizeCanvas();
+
+userInput.addEventListener("input", () => runSimulation());
+encodingOption.addEventListener("change", () => runSimulation());
+
+askHighSlider.addEventListener("input", event => { askHigh = event.target.value; runSimulation(); });
+askLowSlider.addEventListener("input", event => { askLow = event.target.value; runSimulation(); });
+fskHighSlider.addEventListener("input", event => { fskHigh = event.target.value; runSimulation(); });
+fskLowSlider.addEventListener("input", event => { fskLow = event.target.value; runSimulation(); });
