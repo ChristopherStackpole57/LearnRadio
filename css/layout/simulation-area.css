@@ -1,0 +1,59 @@
+@import "/css/base/colors.css";
+@import "/css/base/font.css";
+
+#simulation-control {
+    gap: 0.5vh;
+}
+
+#encoding-select {
+    width: 10vw;
+}
+
+#user-input {
+    width: 10vw;
+}
+
+/* --- Run Simulation Button --- */
+#run-simulation-button {
+
+    border-radius: 0.35vw;
+    
+    padding: 1vh;
+
+    font-weight: var(--progressor-button-weight-std);
+    font-size: var(--progressor-button-size-std);
+
+    background-color: var(--green);
+    color: var(--white);
+
+    transition: background-color 0.2s ease;
+}
+
+#run-simulation-button:hover {
+    background-color: var(--dark-green);
+}
+
+#run-simulation-button:active {
+    background-color: var(--light-gray);
+}
+
+#run-simulation-button:focus-active {
+    outline: 0.15vw solid var(--light-gray);
+    outline-offset: 0.2vw;
+}
+
+/* --- Simulation Canvas --- */
+#simulation-canvas {
+    display: flex;
+    flex-grow: 1;
+
+    padding: 0 5%;
+
+    width: 90%;
+    height: 60vh;
+}
+
+/* --- Simulation Controls --- */
+#simulation-controls {
+    float: right;
+}

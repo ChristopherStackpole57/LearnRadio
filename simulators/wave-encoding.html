@@ -11,13 +11,27 @@
         <site-header></site-header>
         <main>
             <h1>Wave Encoding</h1>
-            <h3>Amplitude Modulation</h3>
-            <hr/>
-            <h3>Frequency Modulation</h3>
+            <div id="simulation-controls">
+                    <p>
+                        controls
+                    </p>
+                </div>
+            <div id="simulation-control">
+                <label for="encoding-select">Choose an Encoding Type:</label>
+                <select id="encoding-select">
+                    <option value="">-- Please Choose An Option --</option>
+                    <option value="ask">Amplitude Shift Keying</option>
+                    <option value="fsk">Frequency Modulation</option>
+                </select><br/>
+                <input type="text" value="LearnRadio" id="user-input"/><br/>
+                <button id="run-simulation-button">Run Simulation</button>
+            </div>
+            <canvas id="simulation-canvas"></canvas>
         </main>
         <footer>
 
         </footer>
-        <script src="/scripts/load_components.js"></script>
+        <script defer src="/scripts/load_components.js"></script>
+        <script defer src="/scripts/simulations/wave-encoding.js"></script>
     </body>
 </html>
