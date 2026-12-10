@@ -8,7 +8,9 @@
 @import "/css/base/nav.css";
 
 /* --- Components --- */
+@import "/css/components/carousel.css";
 @import "/css/components/equation-text.css";
+@import "/css/components/image-holder.css";
 @import "/css/components/page-viewer.css";
 @import "/css/components/progressor-buttons.css";
 @import "/css/components/quiz-form.css";
@@ -20,3 +22,4 @@
 /* --- Layout --- */
 @import "/css/layout/hero.css";
 @import "/css/layout/preview-mode.css";
+@import "/css/layout/simulation-area.css";

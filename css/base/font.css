@@ -1,4 +1,6 @@
 :root {
+    --preferred-font-family: Helvetica, sans-serif;
+
     --menu-weight-std: bold;
     --menu-size-std: 1.25vw;
 
@@ -11,6 +13,8 @@
     --main-h3-size-std: 1.5vw;
     --main-p-weight-std: normal;
     --main-p-size-std: 1.25vw;
+    --main-attr-weight-std: normal;
+    --main-attr-size-std: 0.75vw;
 
     --progressor-button-weight-std: bold;
     --progressor-button-size-std: 1.5vw;

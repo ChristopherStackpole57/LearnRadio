@@ -1,0 +1,37 @@
+@import "/base/colors.css";
+@import "/base/font.css";
+
+image-holder {
+    margin: 0 30vw;
+
+    display: block;
+
+    width: 40vw;
+    height: auto;
+}
+
+image-holder img {
+    width: 100%;
+    height: auto;
+
+    border-radius: 15px;
+    border: 3px solid black;
+}
+
+image-holder a {
+    display: block;
+
+    font-weight: var(--main-attr-weight-std);
+    font-size: var(--main-attr-size-std);
+    text-align: center;
+    text-decoration: none;
+
+    color: var(--light-gray);
+
+    transition: color 0.2s ease;
+}
+
+image-holder a:hover {
+    color: var(--blue-gray);
+    text-decoration: underline;
+}

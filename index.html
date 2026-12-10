@@ -40,12 +40,48 @@
                         Start Learning
                     </a>
                 </div>
-                <iframe id="page-viewer" src="/radio-basics/02-radio-waves.html?preview=true"></iframe>
+                <div class="carousel">
+                    <button onclick="navigateCarousel(-1)">
+                        <img id="left-carousel-button-img" src="/images/icons/left_arrow_unfilled_flipped.png"/>
+                    </button>
+                    <div class="carousel-track" id="carousel-track">
+                        <carousel-slide
+                            source="/radio-basics/01-introduction.html"
+                            title="Introduction"
+                            description="Learn the fundmentals of Radio"
+                        ></carousel-slide>
+                        <carousel-slide
+                            source="/radio-basics/02-radio-waves.html"
+                            title="Radio Waves"
+                            description="Learn How Radio Waves Work"
+                        ></carousel-slide>
+                        <carousel-slide
+                            source="/radio-basics/03-applications.html"
+                            title="Applications"
+                            description="Learn Where Radio is Used"
+                        ></carousel-slide>
+                        <carousel-slide
+                            source="/radio-basics/04-amateur-radio.html"
+                            title="Amateur Radio"
+                            description="Learn About Amateur Radio"
+                        ></carousel-slide>
+                        <carousel-slide
+                            source="/radio-basics/05-sdr-fpga.html"
+                            title="SDR/FPGA"
+                            description="Learn What SDR and FPGA Are"
+                        ></carousel-slide>
+                    </div>
+                    <button onclick="navigateCarousel(1)">
+                        <img id="right-carousel-button-img" src="/images/icons/right_arrow_unfilled_flipped.png"/>
+                    </button>
+                </div>
+                <!---<iframe id="page-viewer" src="/radio-basics/02-radio-waves.html?preview=true"></iframe>--->
             </section>
         </main>
         <footer>
 
         </footer>
+        <script src="/scripts/navigate_carousel.js"></script>
         <script src="/scripts/load_components.js"></script>
     </body>
 </html>
