@@ -1,12 +1,21 @@
 <?php
 
 function main(array $event, object $context): array {
+    /*return [
+        "statusCode" => 200,
+        "headers" => [
+            "Content-Type" => "application/json"
+        ],
+        "body" => [
+            "event" => $event
+        ]
+    ];*/
+
     // Handle CORS preflight requests
-    if (($event["http"]["method"] ?? "") === "OPTIONS") {
+    if (strtoupper($event["http"]["method"] ?? "") === "OPTIONS") {
         return [
             "statusCode" => 204,
             "headers" => [
-                "Access-Control-Allow-Origin" => "https://learn-radio-xreu8.ondigitalocean.app",
                 "Access-Control-Allow-Methods" => "POST, OPTIONS",
                 "Access-Control-Allow-Headers" => "Content-Type"
             ]
@@ -21,35 +30,55 @@ function main(array $event, object $context): array {
         ];
     }
 
-    $filename = basename(trim($event["quiz_source"] ?? ""));
-    $source = __DIR__ . "/quiz_answers/" . $filename;
+    $body = $event["http"]["body"] ?? "";
+    if ($event["http"]["isBase64Encoded"] ?? false) {
+        $body = base64_decode($body, true);
+    }
 
-    if (empty($filename) || !is_file($source)) {
+    $payload = json_decode($body, true);
+    if (!is_array($payload)) {
+        echo "ERROR: Invalid JSON payload: " . $payload;
         return [
-            "statusCode" => 404,
-            "body" => ["error" => "Quiz not found"]
+            "statusCode" => 400,
+            "headers" => [
+                "Content-Type" => "application/json"
+            ],
+            "body" => ["error" => "Invalid JSON payload"]
         ];
     }
 
+    $filename = basename(trim($payload["quiz_source"] ?? ""));
+    $source = __DIR__ . "/quiz_answers/" . $filename;
+
+    if (empty($filename) || !is_file($source)) {
+        echo "ERROR: Could not find quiz: " . $filename;
+        return [
+            "statusCode" => 404,
+            "body" => ["error" => "Quiz not found."]
+        ];
+    }
+
+    echo "Parsing for correct answers on file: " . $source;
     $correctAnswers = file(
         $source,
         FILE_IGNORE_NEW_LINES | FILE_SKIP_EMPTY_LINES
     );
+    echo "Found correct answers: " . $correctAnswer;
 
     $results = [];
+    $results["filedata"] = $correctAnswers;
 
     foreach ($correctAnswers as $index => $correctAnswer) {
         $question = "q" . ($index + 1);
-        $submittedAnswer = $event[$question] ?? null;
+        $submittedAnswer = $payload[$question] ?? null;
 
-        $results[$question] = strtolower($submittedAnswer) === strtolower($correctAnswer);
+        $results["meta"][$question] = $submittedAnswer;
+
+        $results["marked"][$question] = strtolower($submittedAnswer) === strtolower($correctAnswer);
     }
 
     return [
         "statusCode" => 200,
-        "headers" => [
-            "Access-Control-Allow-Origin" => "https://learn-radio-xreu8.ondigitalocean.app"
-        ],
         "body" => $results
     ];
 }

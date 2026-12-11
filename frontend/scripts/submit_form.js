@@ -2,7 +2,8 @@ let quiz = null;
 let form = null;
 
 function markResponses(results) {
-    for (const [qnum, isCorrect] of Object.entries(results)) {
+    const marked = results["marked"];
+    for (const [qnum, isCorrect] of Object.entries(marked)) {
         const questionFieldset = form.querySelector(`#${qnum} fieldset`);
         
         if (isCorrect) {
@@ -50,7 +51,7 @@ async function handleSubmit(event) {
         const response = await fetch(form.action, {
             method: "POST",
             headers: {
-                "ContentType": "application/json"
+                "Content-Type": "application/json"
             },
             body: JSON.stringify(payload)
         });
