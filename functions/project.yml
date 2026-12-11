@@ -1,0 +1,6 @@
+packages:
+  - name: api
+    functions:
+      - name: validate
+        runtime: php:default
+        web: true
