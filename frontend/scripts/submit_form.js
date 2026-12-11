@@ -46,9 +46,13 @@ async function handleSubmit(event) {
     }
 
     try {
+        const payload = Object.fromEntries(formData.entries());
         const response = await fetch(form.action, {
-            method: form.method,
-            body: formData
+            method: "POST",
+            headers: {
+                "ContentType": "application/json"
+            },
+            body: JSON.stringify(payload)
         });
         if (!response.ok) {
             const responseText = await response.text();
