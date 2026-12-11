@@ -45,15 +45,22 @@ async function handleSubmit(event) {
         if (values.length > 0) formData.set(qnum, values);
     }
 
+    try {
+        const response = await fetch(form.action, {
+            method: form.method,
+            body: formData
+        });
+        if (!response.ok) {
+            throw new Error(`HTTP Error.\nStatus: ${response.status}\nStatus Text: ${response.statusText}`);
+            response.
+        }
 
-    const response = await fetch(form.action, {
-        method: form.method,
-        body: formData
-    });
+        const results = await response.json();
 
-    const results = await response.json();
-
-    markResponses(results);
+        markResponses(results);
+    } catch(error) {
+        console.log('Fetch failed.', error);
+    }
 } 
 
 async function awaitQuizInit() {
