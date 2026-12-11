@@ -52,7 +52,6 @@ async function handleSubmit(event) {
         });
         if (!response.ok) {
             throw new Error(`HTTP Error.\nStatus: ${response.status}\nStatus Text: ${response.statusText}`);
-            response.
         }
 
         const results = await response.json();
