@@ -54,12 +54,13 @@ async function handleSubmit(event) {
             },
             body: JSON.stringify(payload)
         });
+        const responseText = await response.text();
         if (!response.ok) {
-            const responseText = await response.text();
             throw new Error(`HTTP Error: ${response.status}\n${responseText}`);
         }
+        console.log(responseText);
 
-        const results = await response.json();
+        const results = JSON.parse(responseText);
 
         markResponses(results);
     } catch(error) {
