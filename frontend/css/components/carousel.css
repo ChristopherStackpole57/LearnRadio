@@ -90,7 +90,7 @@ carousel-slide iframe {
 
 @media (max-width: 750px) {
     .carousel {
-        width: 100%;
+        width: 80vw;
         height: 50vw;
 
         margin-top: 5vh;
