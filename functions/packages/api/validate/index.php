@@ -1,16 +1,6 @@
 <?php
 
 function main(array $event, object $context): array {
-    /*return [
-        "statusCode" => 200,
-        "headers" => [
-            "Content-Type" => "application/json"
-        ],
-        "body" => [
-            "event" => $event
-        ]
-    ];*/
-
     // Handle CORS preflight requests
     if (strtoupper($event["http"]["method"] ?? "") === "OPTIONS") {
         return [
@@ -30,24 +20,7 @@ function main(array $event, object $context): array {
         ];
     }
 
-    $body = $event["http"]["body"] ?? "";
-    if ($event["http"]["isBase64Encoded"] ?? false) {
-        $body = base64_decode($body, true);
-    }
-
-    $payload = json_decode($body, true);
-    if (!is_array($payload)) {
-        echo "ERROR: Invalid JSON payload: " . $payload;
-        return [
-            "statusCode" => 400,
-            "headers" => [
-                "Content-Type" => "application/json"
-            ],
-            "body" => ["error" => "Invalid JSON payload"]
-        ];
-    }
-
-    $filename = basename(trim($payload["quiz_source"] ?? ""));
+    $filename = basename(trim($event["quiz_source"] ?? ""));
     $source = __DIR__ . "/quiz_answers/" . $filename;
 
     if (empty($filename) || !is_file($source)) {
@@ -58,22 +31,16 @@ function main(array $event, object $context): array {
         ];
     }
 
-    echo "Parsing for correct answers on file: " . $source;
     $correctAnswers = file(
         $source,
         FILE_IGNORE_NEW_LINES | FILE_SKIP_EMPTY_LINES
     );
-    echo "Found correct answers: " . $correctAnswer;
 
     $results = [];
-    $results["filedata"] = $correctAnswers;
 
     foreach ($correctAnswers as $index => $correctAnswer) {
         $question = "q" . ($index + 1);
-        $submittedAnswer = $payload[$question] ?? null;
-
-        $results["meta"][$question] = $submittedAnswer;
-
+        $submittedAnswer = $event[$question] ?? null;
         $results["marked"][$question] = strtolower($submittedAnswer) === strtolower($correctAnswer);
     }
 

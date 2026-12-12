@@ -8,26 +8,27 @@ site-header {
     position: sticky;
     top: 0;
 
-    height: 7.5vh;
+    min-height: 7.5vh;
+    height: fit-content;
 
-    z-index: 1;
+    z-index: 2;
 }
 
 /* --- Section Header --- */
 section-header {
     position: relative;
 
-    width: 12.5vw;
+    min-width: fit-content;
+    width: 7.5vw;
     height: 100%;
 
-    padding-left: 1%;
-    padding-right: 1%;
+    padding: 0 2%;
 
     transition: background-color 0.2s ease;
 }
 
 section-header.small-width {
-    width: 5vw;
+    width: fit-content;
     height: 100%;
 }
 
@@ -44,7 +45,9 @@ section-header a {
     display: flex;
     align-items: center;
 
-    width: 100%;
+    min-width: 100%;
+    width: fit-content;
+    min-height: 7.5vh;
     height: 100%;
 
     font-weight: var(--menu-weight-std);
@@ -53,13 +56,9 @@ section-header a {
     text-decoration: none;
 }
 
-section-header a img {
-    max-width: 20%;
+section-header a > img {
+    width: clamp(32px, 3.0vw, 128px);
     height: auto;
-}
-
-section-header.small-width a img {
-    max-width: 50%;
 }
 
 section-header a p {
@@ -94,7 +93,7 @@ section-header a:link, section-header a:visited {
 }
 
 .drop-down-icon img {
-    max-width: 0.75vw;
+    max-width: clamp(12px, 0.75vw, 128px);
     height: auto;
 }
 
@@ -121,8 +120,6 @@ section-header:hover .drop-down-icon-normal {
     transition-delay: 0s;
 }
 
-
-
 /* --- Section Header Dropdown --- */
 section-header-dropdown {
     display: block;
@@ -141,6 +138,8 @@ section-header-dropdown {
     background-color: var(--navy-blue);
     
     color: var(--white);
+
+    z-index: 2;
 
     clip-path: inset(0 0 100% 0);
     transition: clip-path 1.0s ease, visibility 0s linear 0.5s;

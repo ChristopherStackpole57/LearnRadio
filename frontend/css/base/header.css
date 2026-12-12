@@ -4,8 +4,17 @@
 header {
     display: flex;
     flex-direction: row;
+    flex-wrap: wrap;
 
-    height: 7.5vh;
+    min-height: 7.5vh;
+    height: fit-content;
 
     background-color: var(--white);
+}
+
+@media (max-width: 1060px) {
+    header {
+        justify-content: center;
+        align-items: center;
+    }
 }

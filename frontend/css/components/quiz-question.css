@@ -6,9 +6,8 @@ quiz-question,
 quiz-question-inline {
     display: block;
 
-    margin: 5vh 0;
-
-    width: 100%;
+    margin: 2vh clamp(5px, 3vw, 100px);
+    min-width: 90%;
 }
 
 /* --- Fieldsets --- */

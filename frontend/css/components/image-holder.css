@@ -35,3 +35,10 @@ image-holder a:hover {
     color: var(--blue-gray);
     text-decoration: underline;
 }
+
+@media (max-width: 1060px) {
+    image-holder {
+        margin: 0 5vw;
+        width: 80vw;
+    }
+}

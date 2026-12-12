@@ -2,20 +2,22 @@
     --preferred-font-family: Helvetica, sans-serif;
 
     --menu-weight-std: bold;
-    --menu-size-std: 1.25vw;
+    --menu-size-std: clamp(8px, 0.75rem, 25px);
 
     --nav-weight-std: normal;
-    --nav-size-std: 1.0vw;
+    --nav-size-std: clamp(6px, 1.0rem, 24px);
 
     --main-h1-weight-std: bold;
-    --main-h1-size-std: 1.75vw;
+    --main-h1-size-std: clamp(20px, 2.5rem, 50px);
+    --main-h2-weight-std: bold;
+    --main-h2-size-std: clamp(16px, 1.5vw, 46px);
     --main-h3-weight-std: bold;
-    --main-h3-size-std: 1.5vw;
+    --main-h3-size-std: clamp(12px, 1.5rem, 42px);
     --main-p-weight-std: normal;
-    --main-p-size-std: 1.25vw;
+    --main-p-size-std: clamp(8px, 1.25rem, 40px);
     --main-attr-weight-std: normal;
-    --main-attr-size-std: 0.75vw;
+    --main-attr-size-std: clamp(4px, 0.75rem, 24px);
 
     --progressor-button-weight-std: bold;
-    --progressor-button-size-std: 1.5vw;
+    --progressor-button-size-std: clamp(16px, 1.5rem, 46px);
 }

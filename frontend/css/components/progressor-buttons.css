@@ -49,6 +49,13 @@
     color: var(--white);
 }
 
+@media (max-width: 1060px) {
+    .progressor-buttons {
+        justify-content: center;
+        align-items: center;
+    }
+}
+
 /* --- Back Arrow Button --- */
 .back-arrow-button {
     max-width: 5%;

@@ -4,14 +4,14 @@
     "namespace": "fn-64798673-3e89-4643-b979-6a0013b234fa",
     "packageVersions": {
       "api": {
-        "version": "0.0.20",
+        "version": "0.0.25",
         "digest": "4d1ce8303b7194e73e53c1ad9e48feee52693017bf2baf75223f1ec012e23a3b"
       }
     },
     "actionVersions": {
       "api/validate": {
-        "version": "0.0.23",
-        "digest": "0adc4f7dc0a5ebc6e78fb3b6ae8a124511fe93e97a5e00b602dc72f0005e4bef"
+        "version": "0.0.28",
+        "digest": "7aea49960a1cab9ffbef2107fb14586ad9633b8591de798396109958c3924d77"
       }
     }
   }

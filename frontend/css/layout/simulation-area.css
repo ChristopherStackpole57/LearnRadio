@@ -65,3 +65,14 @@
 
     padding: 0 2vw;
 }
+
+@media (max-width: 1060px) {
+    #encoding-select,
+    #user-input {
+        width: 45vw;
+    }
+
+    #simulation-sliders {
+        visibility: hidden;
+    }
+}

@@ -84,3 +84,16 @@ carousel-slide iframe {
     font-weight: var(--nav-weight-std);
     font-size: var(--nav-size-std);
 }
+
+@media (max-width: 1060px) {
+    .carousel {
+        width: 100%;
+        height: 50vw;
+
+        margin-top: 5vh;
+    }
+
+    .carousel-track {
+        gap: 10px;
+    }
+}
