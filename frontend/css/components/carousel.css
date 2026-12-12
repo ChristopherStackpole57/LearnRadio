@@ -3,16 +3,17 @@
 
 .carousel {
     display: flex;
+    flex: 0 1 45%;
     gap: 1.5vw;
 
     position: relative;
 
     overflow: hidden;
 
-    width: auto;
+    min-width: 0;
     height: 45vh;
 
-    container-type: size;
+    container-type: inline-size;
 }
 
 .carousel button {
@@ -29,6 +30,8 @@
 
 .carousel-track {
     display: flex;
+    flex: 1 1 0;
+    min-width: 0;
     gap: 20px;
 
     overflow-x: auto;
