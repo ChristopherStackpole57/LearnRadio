@@ -24,7 +24,7 @@ main h2 {
     font-size: var(--main-h2-size-std);
 }
 
-main h3 {
+main h2.content-section-headers {
     font-weight: var(--main-h3-weight-std);
     font-style: italic;
     font-size: var(--main-h3-size-std);

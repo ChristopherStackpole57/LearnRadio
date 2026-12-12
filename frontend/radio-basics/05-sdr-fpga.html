@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
     <head>
         <meta charset="utf-8"/>
         <meta name="viewport" content="width=device-width, initial-scale=1"/>
@@ -19,17 +19,17 @@
         <main>
             <div class="progressor-buttons">
                 <a href="04-amateur-radio.html">
-                    <img class="back-arrow-button" src="../images/icons/left_arrow.png"/>
+                    <img class="back-arrow-button" src="../images/icons/left_arrow.png" alt=""/>
                     <p>Back</p>
                 </a>
                 <a href="01-introduction.html">
                     <p>Restart</p>
-                    <img class="forward-arrow-button" src="../images/icons/right_arrow.png"/>
+                    <img class="forward-arrow-button" src="../images/icons/right_arrow.png" alt=""/>
                 </a>
             </div>
             <hr/>
             <h1>05. SDR and FPGA</h1>
-            <h3>Software Defined Radio and Field Programmable Gate Arrays</h3>
+            <h2 class="content-section-header">Software Defined Radio and Field Programmable Gate Arrays</h2>
             <p>
                 Traditional radio systems often rely on specialized electronic circuits to perform specific functions. A conventional
                 receiver might use dedicated hardware to filter signals, tune to a frequency, demodulate a transmission, and recover
@@ -46,7 +46,7 @@
                 <br/><br/>
                 Together, SDR and FPGA technology form the foundation of many modern communication, Radar, and Electronic Warfare systems.
             </p>
-            <h3>What is Software Defined Radio?</h3>
+            <h2 class="content-section-header">What is Software Defined Radio?</h2>
             <p>
                 A Software Defined Radio is a radio system in which many signal processing functions are implemented or controlled through
                 software rather than being fixed entirely in dedicated hardware. A traditional radio may require different hardware circuits 
@@ -79,7 +79,7 @@
                 <br/><br/>
                 Thisd separation between the physical radio hardware and the digital processing makes SDR systems highly adapatable.
             </p>
-            <h3>The SDR Signal Chain</h3>
+            <h2 class="content-section-header">The SDR Signal Chain</h2>
             <p>
                 To understand how an SDR works, it helps to follow a signal through the system.
                 <br/><br/>
@@ -141,7 +141,7 @@
                 Not all SDR devices support transmission. Some inexpensive devices, such as common RTL-SDR receivers, are designed for rcepetion
                 only. Transmitting requires hardware with a suitable transmit chain, as well as compliance with applicable radio regulations.
             </p>
-            <h3>Analog-to-Digital Conversion and Sampling</h3>
+            <h2 class="content-section-header">Analog-to-Digital Conversion and Sampling</h2>
             <p>
                 An ADC converts a continuously varying analog signal into digital data that a computer or digital processing system can manipulate.
                 This process is called sampling. Rather than representing the signal at every possible instant in time, the ADC measures its amplitude
@@ -161,7 +161,7 @@
                 is particularly useful for digital signal processing. I/Q data is commonly used for frequency translation, filtering, demodulation, and
                 spectrum analysis.
             </p>
-            <h3>Digital Signal Processing</h3>
+            <h2 class="content-section-header">Digital Signal Processing</h2>
             <p>
                 Digital Signal Processing (DSP) refers to the mathematical manipulation of signals represented as digital data. In an SDR, DSP performs many
                 of the operations needed to recover information from received signals or prepare information for transmission.
@@ -195,7 +195,7 @@
                 these operations are implemented digitally, they can be modified, reordered, or replaced without necessarily changing the physical radio
                 hardware.
             </p>
-            <h3>What is an FPGA?</h3>
+            <h2 class="content-section-header">What is an FPGA?</h2>
             <p>
                 A Field Programmable Gate Array (FPGA) is an integrated circuit containing programmable digital logic.
                 <br/><br/>
@@ -222,7 +222,7 @@
                 an FPGA circuit that performs digital filtering. Once configured, the FPGA can process incoming samples continuously as they arrive. This makes
                 FPGAs particularly useful for applications that require high throughput, predictable timing, and low latency.
             </p>
-            <h3>Why Use FPGAs in SDR?</h3>
+            <h2 class="content-section-header">Why Use FPGAs in SDR?</h2>
             <p>
                 Modern SDR systems can generate enormous amounts of digital data. Processing every sample in a general-purpose computer can become computationally
                 expensive, particularly when working with wide bandwidths or multiple simultaneous channels. FPGAs can perform certain signal processing operations
@@ -256,7 +256,7 @@
                 every task. They require specialized development, and theur logic resources are limited. However, they are particularly useful when a system needs to process
                 data continuously with predictable timing.
             </p>
-            <h3>CPUs, GPUs, and FPGAs</h3>
+            <h2 class="content-section-header">CPUs, GPUs, and FPGAs</h2>
             <p>
                 Modern SDR systems may use several different types of processing hardware. Each has different strengths and weaknesses.
                 <br/><br/>
@@ -273,7 +273,7 @@
                 frequency conversion, transfer the resulting samples to a CPU for demodulation and protocol processing, and use a GPU for computationally intensive analysis.
                 The exact division of work depends on the radio's hardware architecture and the requirements of the application.
             </p>
-            <h3>SDR and Software Development Tools</h3>
+            <h2 class="content-section-header">SDR and Software Development Tools</h2>
             <p>
                 One of the most imporant advantages of SDR is the ability to develop and modify radio systems using software. Several tools are commonly used for SDR development:
             </p>
@@ -296,7 +296,7 @@
                 Some SDR platforms also provide development tools for programming their onboard FPGAs. This allows developers to move computationally intensive
                 processing from a host computer onto the radio hardware itself.
             </p>
-            <h3>Common SDR Hardware</h3>
+            <h2 class="content-section-header">Common SDR Hardware</h2>
             <p>
                 SDR hardware comes in many forms, ranging from inexpensive receive-only devices to advanced transceivers capable of handling wide bandwiths and
                 multiple channels.
@@ -323,7 +323,7 @@
                 The appropriate hardware depends on the application. A basic receiver is sufficient for learning about signal reception and analysis, while
                 more advanced projects may require transmit capability, wider bandwidths, multiple channels, or onboard FPGA processing.
             </p>
-            <h3>Conclusion</h3>
+            <h2 class="content-section-header">Conclusion</h2>
             <p>
                 Software Defined Radio has changed how modern radio systems are designed and developed. By moving many traditional radio functions into digital
                 processing, SDR allows a single hardware platform to support a wide variety of communication and signal-processing applications.
