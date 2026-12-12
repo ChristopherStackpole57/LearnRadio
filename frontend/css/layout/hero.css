@@ -9,7 +9,7 @@
 
     margin: 10vh 10vw 0;
 
-    width: 80%;
+    width: auto;
 }
 
 @media (max-width: 750px) {
