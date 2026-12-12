@@ -66,7 +66,7 @@
     padding: 0 2vw;
 }
 
-@media (max-width: 1060px) {
+@media (max-width: 750px) {
     #encoding-select,
     #user-input {
         width: 45vw;

@@ -12,7 +12,7 @@ header {
     background-color: var(--white);
 }
 
-@media (max-width: 1060px) {
+@media (max-width: 750px) {
     header {
         justify-content: center;
         align-items: center;

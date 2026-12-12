@@ -31,7 +31,7 @@
     outline-offset: 0.2vw;
 }
 
-@media (max-width: 1060px) {
+@media (max-width: 750px) {
     #start-learning {
         margin: 15vw;
     }

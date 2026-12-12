@@ -36,7 +36,7 @@ image-holder a:hover {
     text-decoration: underline;
 }
 
-@media (max-width: 1060px) {
+@media (max-width: 750px) {
     image-holder {
         margin: 0 5vw;
         width: 80vw;

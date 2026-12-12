@@ -46,7 +46,7 @@ main.main-flipped-colors {
     color: var(--white);
 }
 
-@media (max-width: 1060px) {
+@media (max-width: 750px) {
     main,
     main.main_flipped_colors {
         padding: 5vw;
